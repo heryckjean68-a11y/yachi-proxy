@@ -1,0 +1,1 @@
+{\n  "rewrites": [\n    {\n      "source": "/(.*)",\n      "destination": "http://ndz-01.nodzhostinger.com.br:20068/$1"\n    }\n  ]\n}
